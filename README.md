@@ -2,6 +2,8 @@
 
 An AI-assisted business workflow built with **LangChain**, **LangGraph**, **Chroma**, **Streamlit** and **Amazon Bedrock** for Project 2 of the 2494 Gen-AI Python training program.
 
+> **Team project:** built by Team 3 of the 2494 Gen-AI cohort, **Tristan Nguyen** and **Shashwat Sharma** (see [Team Members](#team-members)).
+
 ## Business & Users
 
 - **Business:** the 2494 Cohort Operations Desk. It answers curriculum and schedule questions, and it handles learners' operational requests (lab/project extensions, QC retakes, excused absences) under written cohort policies.
